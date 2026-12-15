@@ -4,10 +4,10 @@ go 1.27
 
 require (
 	github.com/cucumber/godog v0.16.0
-	github.com/mattn/go-runewidth v0.0.31
+	github.com/mattn/go-runewidth v0.0.33
 	github.com/stretchr/testify v1.12.1
-	github.com/tidwall/gjson v1.20.2
-	github.com/tidwall/pretty v1.3.0
+	github.com/tidwall/gjson v1.21.3
+	github.com/tidwall/pretty v1.3.1
 	go.yaml.in/yaml/v3 v3.0.6
 )
 
@@ -40,7 +40,7 @@ require (
 	github.com/spf13/viper v1.21.0 // indirect
 	github.com/stretchr/objx v0.5.3 // indirect
 	github.com/subosito/gotenv v1.6.0 // indirect
-	github.com/tidwall/match v1.1.1 // indirect
+	github.com/tidwall/match v1.2.0 // indirect
 	github.com/vektra/mockery/v2 v2.53.7 // indirect
 	golang.org/x/mod v0.42.0 // indirect
 	golang.org/x/sync v0.24.0 // indirect
